@@ -89,3 +89,8 @@ BELEGT        oeis-a109095.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ N a b : ℕ, 2
 BELEGT        Erdos396.erdos_396.R8.H2.R3.H1  offen=2  abgelehnt=1  ∀ p n : ℕ, p.Prime → ((Finset.range (Nat.log p n + 1)).filter (fun r => p ≤ 2 * ((n / p ^ 
 NUR-ABGELEHNT Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H2.R1.H1  offen=1  abgelehnt=1  ∃ A : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → (∀ p, p.Prime ∧ p ≠ 2 ∧ p ^ 2 ∣ n ↔ p = 3
 BELEGT        Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H2.R1.H3  offen=2  abgelehnt=1  ∃ A : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → (∀ p, p.Prime ∧ p ≠ 2 ∧ p ^ 2 ∣ n ↔ p = 3
+BELEGT        Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H3.R1.H4  offen=2  abgelehnt=1  ∃ A : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → (∀ p, p.Prime ∧ p ≠ 2 ∧ p ^ 2 ∣ n ↔ p = 3
+BELEGT        Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R3.H1  offen=2  abgelehnt=1  ∀ k p : ℕ, 2 ≤ k → 0 < p → ∀ E : Finset (ZMod p), (¬ ∃ a d : ZMod p, d ≠ 0 ∧ ∀ i : ℕ, i < 
+BELEGT        Erdos409.erdos_409.parts.ii.R1.H1  offen=2  abgelehnt=1  (∃ a : ℕ → ℕ, (a 0).Prime ∧ a 0 < a 1 ∧ ∀ k : ℕ, φ (a (k + 1)) + 1 = a k) → ∃ (p : ℕ) (_ :
+NUR-ABGELEHNT Erdos1052.erdos_1052.R1.H2.R2.H3.R2.H4.R2.H3  offen=1  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → 4 ≤ padicValNat 2 n → ¬ 3 ∣ n → 12 ≤ padicValNat 2
+BELEGT        opg-chords-of-longest-cycles.R2.H1  offen=2  abgelehnt=1  ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V), IsKConnected G 3 → G.IsHamil
