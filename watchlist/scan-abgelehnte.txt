@@ -35,3 +35,57 @@ BELEGT        oeis-a373615.R1.H1  offen=2  abgelehnt=1  ∀ c q : ℕ, IsPractic
 BELEGT        oeis-a349661.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, n ≤ 200 → (0 < n → ∃ x y z w : ℕ, 2 * x ^ 4 + 2 * y ^ 2 + z ^ 2 + 4 ^ w = 2 * n)
 BELEGT        Erdos396.erdos_396.R1.H2.R2.H2.R2.H2.R1.H2.R1.H2.R2.H2.R2.H1  offen=2  abgelehnt=1  ∀ a b : ℕ, 0 < a → 0 < b → (∀ p : ℕ, p.Prime → a.factorization p ≤ b.factorization p) → a 
 BELEGT        oeis-a352628.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, n ≤ 200 → ∃ a b c d : ℕ, n = a ^ 2 + 2 * b ^ 2 + c ^ 4 + 2 * d ^ 4 + 3 * c ^ 2 * 
+BELEGT        Erdos1052.erdos_1052.R7.H2.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → 5 ≤ n.primeFactors.card → ¬ 3 ∣ n → 50 ≤ padicValN
+BELEGT        oeis-a303389.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, n ≤ 200 → (1 < n → ∃ a b c d : ℕ, a * (a + 1) / 2 + b * (b + 1) / 2 + 5 ^ c + 5 ^
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3.H3.R2.H2  offen=2  abgelehnt=1  ∀ S X Y Z : Finset ℝ², X ⊆ S → Y ⊆ S → Z ⊆ S → X.card ≤ S.card ∧ Y.card ≤ S.card ∧ Z.card 
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R2.H3.R2.H2  offen=2  abgelehnt=1  ∀ S X Y Z : Finset ℝ², X ⊆ S → Y ⊆ S → Z ⊆ S → X.card ≤ S.card ∧ Y.card ≤ S.card ∧ Z.card 
+BELEGT        Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H3.R3.H2  offen=3  abgelehnt=1  ∀ h1 h2 h3 s1 t : ℝ, h3 = (1 - s1) * h1 + s1 * h2 → t * h3 = s1 * h2 → (1 - t) * h3 = (1 -
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R2.H3.R2.H3  offen=2  abgelehnt=1  ∀ h1 h2 h3 s1 t : ℝ, h3 = (1 - s1) * h1 + s1 * h2 → t * h3 = s1 * h2 → (1 - t) * h3 = (1 -
+BELEGT        Erdos142.erdos_142.variants.lower.R3.H2.R2.H2.R1.H2.R2.H2.R1.H3  offen=2  abgelehnt=1  ∀ k : ℕ, ∃ c : ℕ → Fin (3 ^ k), ∀ a t : ℕ, c a = c (a + t) → c (a + t) = c (a + 2 * t) → 1
+BELEGT        Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R1.H2.R3.H2.R2.H2  offen=2  abgelehnt=1  ∀ k : ℕ, ∃ c : ℕ → Fin (3 ^ k), ∀ a t : ℕ, c a = c (a + t) → c (a + t) = c (a + 2 * t) → 1
+BELEGT        Erdos396.erdos_396.R1.H2.R1.H3.R3.H1.R3.H3.R1.H2.R2.H1  offen=3  abgelehnt=1  ∀ a L p : ℕ, ((a + L).descFactorial L).factorization p = ∑ i ∈ range L, (a + i + 1).factor
+BELEGT        mo-80690.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, 1 < n → n ≤ 10000 → ∃ x y z : ℕ, 0 < x ∧ 0 < y ∧ 0 < z ∧ (4 : ℚ) / n = 1 / x + 1 
+BELEGT        Erdos1052.erdos_1052.R2.H2.R3.H1.R3.H2.R2.H1.R2.H2  offen=2  abgelehnt=1  ∀ p e : ℕ, (p % 3 = 2 ∧ Odd e → 3 ∣ 1 + p ^ e) ∧ ((p % 3 = 1 ∨ (p % 3 = 2 ∧ Even e)) → ¬ 3
+BELEGT        Erdos1052.erdos_1052.R2.H2.R3.H2.R2.H2.R2.H1.R2.H3  offen=4  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → 0 < n ∧ ∏ p ∈ n.primeFactors, (1 + p ^ n.factoriza
+BELEGT        oeis-a303401.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, n ≤ 200 → (1 < n → ∃ a b c d : ℕ, a * (3 * a - 1) / 2 + b * (3 * b - 1) / 2 + 3 ^
+NUR-ABGELEHNT oeis-a267824.R1.H1  offen=1  abgelehnt=1  ∀ p : ℕ, Nat.Prime p → 5 ≤ p → (2 * p ^ 2 - 1).choose (p ^ 2 - 1) ≡ (2 * p - 1).choose (p 
+BELEGT        Erdos1052.erdos_1052.R2.H2.R3.H1.R3.H2.R2.H1.R3.H3  offen=2  abgelehnt=1  ∀ a p r : ℕ, 1 ≤ a → p.Prime → r.Prime → p ≠ r → p * r ∣ 2 ^ a + 1 → 3 ≤ min p r ∧ (min p 
+BELEGT        opg-the-large-sets-conjecture.R1.H1  offen=2  abgelehnt=1  ∀ L : Set ℕ, (∀ d ∈ L, 0 < d) → (∃ d₀ > 0, ∀ k > 0, k * d₀ ∈ L) → IsLarge L 2 → ∀ r : ℕ, 0
+BELEGT        oeis-a080262.R1.H1.R1.H1  offen=2  abgelehnt=1  ∀ x : ℕ, IsPerfectPower x → IsPerfectPower (x + 1) → ((∃ k : ℕ, x = 2 ^ k) ∨ (∃ k : ℕ, x +
+BELEGT        Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R1.H1.R1.H2.R1.H1  offen=3  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → 0 < padicValNat 2 n ∧ 2 ^ padicValNat 2 n + 1 ∣ n 
+BELEGT        Erdos1052.erdos_1052.R1.H2.R3.H2.R2.H3.R2.H3.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → 0 < padicValNat 2 n ∧ 2 ^ padicValNat 2 n + 1 ∣ n 
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R3.H2.R1.H2.R2.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → 0 < padicValNat 2 n ∧ 2 ^ padicValNat 2 n + 1 ∣ n 
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R1.H2.R2.H1.R3.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → 0 < padicValNat 2 n ∧ 2 ^ padicValNat 2 n + 1 ∣ n 
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H1.R1.H2.R2.H2.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → 0 < padicValNat 2 n ∧ 2 ^ padicValNat 2 n + 1 ∣ n 
+BELEGT        Erdos142.erdos_142.variants.lower.R50.H1.R3.H2  offen=4  abgelehnt=1  ∀ k N t : ℕ, 3 ≤ k → ∃ A : Finset ℕ, A ⊆ Finset.Ioc t (t + N) ∧ (A : Set ℕ).IsAPOfLengthFr
+BELEGT        oeis-a262941.R1.H1  offen=3  abgelehnt=1  ∀ n : ℕ, n ≤ 200 → (0 < n → ∃ k x y z : ℕ, (k = 1 ∨ k = 2) ∧ 0 < z ∧ n = x ^ 4 + 2 ^ k * y
+BELEGT        Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R4.H2.R3.H2  offen=2  abgelehnt=1  ∀ p q : ℕ, p.Prime → (∃ j : ℕ, 1 ≤ j ∧ 2 * (q / p ^ j) < (2 * q) / p ^ j) → ∃ j : ℕ, 1 ≤ j
+BELEGT        Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R1.H1.R1.H1.R2.H1.R2.H2  offen=2  abgelehnt=1  ∀ k N : ℕ, 2 ≤ k → ∀ S : Finset ℕ, S ⊆ Finset.Icc 1 N → (¬ ∃ a d : ℕ, 0 < d ∧ ∀ i < k, a +
+BELEGT        oeis-a154285.R1.H1  offen=3  abgelehnt=1  ∀ n : ℕ, n ≤ 300 → (5 ≤ n → ∃ p s t : ℕ, p.Prime ∧ Odd p ∧ (Odd (lucas s) ∨ Odd (lucas t))
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R2.H3.R3.H2  offen=5  abgelehnt=1  ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P,
+BELEGT        Erdos1052.erdos_1052.R2.H2.R3.H2.R1.H2.R1.H2.R3.H1  offen=4  abgelehnt=1  ∀ (P : Finset ℕ) (e : ℕ → ℕ), (P.filter (fun p => p % 3 = 2 ∧ Odd (e p))).card ≤ (∏ p ∈ P,
+BELEGT        Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H2.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ W1 W2 W3 : Finset ℝ², Disjoint W1 W2 → Disjoint W1 W3 → Disjoint W2 W3 → (W1 ∪ W2 ∪ W3).
+BELEGT        Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H2.R3.H2.R1.H1  offen=3  abgelehnt=1  ∀ W1 W2 W3 : Finset ℝ², Disjoint W1 W2 → Disjoint W1 W3 → Disjoint W2 W3 → (W1 ∪ W2 ∪ W3).
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3.H3.R2.H1  offen=3  abgelehnt=1  ∀ W1 W2 W3 : Finset ℝ², Disjoint W1 W2 → Disjoint W1 W3 → Disjoint W2 W3 → (W1 ∪ W2 ∪ W3).
+BELEGT        Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H2.R1.H1.R3.H1  offen=2  abgelehnt=1  ∀ (k N : ℕ) (S : Finset ℕ), 2 ≤ k → S ⊆ Finset.Icc 1 N → (S : Set ℕ).IsAPOfLengthFree k → 
+BELEGT        wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices.R1.H1  offen=2  abgelehnt=1  ∀ (V : Type) [Finite V] (G : SimpleGraph V), IsThrackle G → (∀ v, (G.neighborSet v).ncard 
+BELEGT        Erdos396.erdos_396.R3.H2.R1.H2.R2.H3.R1.H2.R3.H3.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ p X : ℕ, p.Prime → (Nat.centralBinom X).factorization p ≤ ((Ico 1 (2 * X + 1)).filter fu
+BELEGT        Erdos396.erdos_396.R1.H2.R2.H2.R3.H2.R1.H2.R1.H2.R1.H2.R2.H1  offen=3  abgelehnt=1  ∀ p X : ℕ, p.Prime → (Nat.centralBinom X).factorization p ≤ ∑ j ∈ Icc 1 (Nat.log p (2 * X)
+BELEGT        Erdos396.erdos_396.R1.H2.R2.H2.R3.H2.R1.H2.R3.H4.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ p X : ℕ, p.Prime → (Nat.centralBinom X).factorization p ≤ ∑ j ∈ Icc 1 (Nat.log p (2 * X)
+BELEGT        Erdos101.erdos_101.R1.H2.R1.H2.R2.H2.R1.H2.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ (X Y : Finset ℝ²) (B : Finset (AffineSubspace ℝ ℝ²)), (∀ L ∈ B, ∃ x ∈ X, ∃ y ∈ Y, L = li
+BELEGT        Erdos1052.erdos_1052.R2.H1.R3.H2.R2.H1.R1.H2.R1.H3  offen=5  abgelehnt=1  ∀ n : ℕ, 0 < n → ∏ p ∈ n.primeFactors, (1 + p ^ n.factorization p) = 2 * n → (n.primeFacto
+BELEGT        Erdos396.erdos_396.R3.H2.R2.H2.R1.H2.R2.H2.R1.H2.R3.H1  offen=3  abgelehnt=1  ∀ p n : ℕ, p.Prime → ((Icc 1 (Nat.log p (2 * n))).filter fun j => p ^ j ≤ 2 * (n % p ^ j))
+BELEGT        Erdos396.erdos_396.R3.H2.R2.H2.R1.H2.R2.H2.R3.H3.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ p n : ℕ, p.Prime → ((Icc 1 (Nat.log p (2 * n))).filter fun j => p ^ j ≤ 2 * (n % p ^ j))
+BELEGT        Erdos396.erdos_396.R3.H2.R2.H2.R1.H2.R3.H2.R3.H3.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ p X : ℕ, p.Prime → (Nat.centralBinom X).factorization p ≤ ((Icc 1 (Nat.log p (2 * X))).f
+NUR-ABGELEHNT Erdos1052.erdos_1052.R3.H2.R1.H2.R4.H2.R2.H1.R1.H1  offen=1  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → padicValNat 2 n + 1 = ∑ p ∈ n.primeFactors.erase 2
+BELEGT        Erdos1052.erdos_1052.R3.H2.R2.H2.R1.H3.R3.H2.R3.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → n.factorization 2 + 1 = ∑ p ∈ n.primeFactors.erase
+BELEGT        Erdos101.erdos_101.R2.H1.R3.H2.R3.H4.R1.H2.R1.H1  offen=3  abgelehnt=1  ∀ (S : Finset ℝ²) (T : Finset (S × S × S)), (T : Set (S × S × S)).InjOn (fun t => line[ℝ, 
+BELEGT        Erdos101.erdos_101.R1.H1.R3.H2.R2.H4.R2.H1.R2.H1  offen=2  abgelehnt=1  ∀ (S : Finset ℝ²) (D : Finset (AffineSubspace ℝ ℝ²)), (∀ L ∈ D, L ∈ linesWithPointsFor 4 (
+BELEGT        Erdos101.erdos_101.R1.H1.R3.H2.R3.H4.R1.H2.R1.H1  offen=4  abgelehnt=1  ∀ (S : Finset ℝ²) (D : Finset (AffineSubspace ℝ ℝ²)), (∀ L ∈ D, L ∈ linesWithPointsFor 4 (
+BELEGT        Erdos101.erdos_101.R1.H1.R3.H2.R3.H4.R2.H1.R2.H1  offen=3  abgelehnt=1  ∀ (S : Finset ℝ²) (D : Finset (AffineSubspace ℝ ℝ²)), (∀ L ∈ D, L ∈ linesWithPointsFor 4 (
+NUR-ABGELEHNT Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R4.H2.R2.H1  offen=1  abgelehnt=1  ∀ (S : Finset ℝ²) (D : Finset (AffineSubspace ℝ ℝ²)), (∀ L ∈ D, L ∈ linesWithPointsFor 4 (
+BELEGT        TuzaConjecture.tuza_conjecture.R2.H1  offen=2  abgelehnt=1  ∀ (V : Type) [Fintype V] (G : SimpleGraph V), IsTrianglePacking G {t | G.IsNClique 3 t} → 
+BELEGT        oeis-a109095.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ N a b : ℕ, 2 ≤ a → a < N → 2 ≤ b → b < N → Nat.factorial N = Nat.factorial a * Nat.facto
+BELEGT        Erdos396.erdos_396.R8.H2.R3.H1  offen=2  abgelehnt=1  ∀ p n : ℕ, p.Prime → ((Finset.range (Nat.log p n + 1)).filter (fun r => p ≤ 2 * ((n / p ^ 
+NUR-ABGELEHNT Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H1.R1.H2.R1.H2.R1.H3.R1.H2.R1.H4.R1.H4.R1.H4.R1.H4.R1.H2.R1.H1  offen=1  abgelehnt=1  ∃ A : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → (∀ p, p.Prime ∧ p ≠ 2 ∧ p ^ 2 ∣ n ↔ p = 3
+BELEGT        Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H2.R2.H4.R1.H4.R1.H4.R1.H4.R1.H2.R1.H3  offen=2  abgelehnt=1  ∃ A : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → (∀ p, p.Prime ∧ p ≠ 2 ∧ p ^ 2 ∣ n ↔ p = 3

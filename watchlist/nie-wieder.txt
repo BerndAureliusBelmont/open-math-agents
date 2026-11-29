@@ -81,3 +81,5 @@ oeis-a086642	Nullstellen in Charaktertafeln von S_n, Forschungsniveau
 oeis-a107740	Generatoren von Primzahlen beschränkt, offene Vermutung
 oeis-a174490	Nenner von exp-Koeffizienten, tiefe 2-adische Analyse
 oeis-a179967	Permutationszählung mit Erzeugendenfunktion für alle n, zu groß
+Erdos142.erdos_142.variants.lower.R8.H2	falsch (r 4 3 = 3 > 2 ≥ r 3 3), Widerlegung von Schritten noch nicht freigeschaltet, bereits gemeldet in Issue #90409
+Erdos142.erdos_142.variants.lower.R20.H2	falsch, bereits gemeldet in Issue #69000 und #90409
