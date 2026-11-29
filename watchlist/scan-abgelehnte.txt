@@ -1,3 +1,26 @@
 NUR-ABGELEHNT Erdos142.erdos_142.variants.lower.R8.H2  offen=1  abgelehnt=1  ∀ k N : ℕ, 4 ≤ k → r k N ≤ r 3 N
 BELEGT        oeis-a303363.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, n ≤ 41 → (1 < n → 0 < a n)
 BELEGT        Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R1.H2.R3.H2  offen=12  abgelehnt=2  ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+BELEGT        Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H2.R3.H1  offen=3  abgelehnt=1  ∀ p e : ℕ, Nat.Coprime (1 + p ^ e) (p ^ e)
+BELEGT        Erdos142.erdos_142.variants.lower.R9.H1.R3.H2  offen=3  abgelehnt=1  ∀ k : ℕ, 3 ≤ k → ∀ M : ℕ, r k (2 * M) ≤ 2 * r k M
+BELEGT        Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1  offen=8  abgelehnt=1  ∀ n p i : ℕ, i < p → i ≤ n → p ∣ n - i → n % p = i
+BELEGT        Erdos396.erdos_396.R2.H2.R3.H2.R4.H2.R2.H1.R1.H1  offen=2  abgelehnt=1  ∀ n p i : ℕ, i < p → i ≤ n → p ∣ n - i → n % p = i
+BELEGT        Erdos396.erdos_396.R1.H2.R1.H2.R1.H2.R3.H3.R1.H1.R1.H1  offen=2  abgelehnt=1  ∀ q : ℕ, (∀ p : ℕ, p.Prime → ¬ p * p ∣ q) → Squarefree q
+BELEGT        Erdos396.erdos_396.R3.H2.R1.H2.R1.H2.R1.H2.R2.H1  offen=5  abgelehnt=1  ∀ n p j : ℕ, 0 < p → (2 * n) / p ^ j - 2 * (n / p ^ j) ≤ 1
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R3.H3.R2.H3  offen=3  abgelehnt=1  ∀ a : ℕ, 1 ≤ a → (1 + 2 ^ a).factorization 2 = 0 ∧ Odd (2 ^ a + 1)
+BELEGT        Erdos101.erdos_101.R1.H2.R1.H1.R2.H1.R1.H2.R2.H3  offen=3  abgelehnt=0  ∀ F : MvPolynomial (Fin 2) ℝ, (pderiv 0 F).totalDegree ≤ F.totalDegree
+BELEGT        ZagierMZV.zagier_conjecture.R1.H3.R1.H1  offen=3  abgelehnt=1  Module.finrank ℚ (ZagierMZV.mzvSpanOfWeight 2) = ZagierMZV.zagierDim 2
+BELEGT        oeis-a072341.R1.H1  offen=3  abgelehnt=1  ∀ n : ℕ, n ≤ 60 → 1 ≤ n → ∃ k : ℕ, k ≤ n ∧ Nat.Prime (k * sigma n + 1)
+BELEGT        Erdos142.erdos_142.variants.lower.R31.H2.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ k : ℕ, 5 ≤ k → Antitone (fun i : ℕ => (r k (2 ^ i) : ℝ) / (2 : ℝ) ^ i)
+BELEGT        oeis-a143224.R1.H1  offen=3  abgelehnt=1  ∀ n : ℕ, 0 < n → n ≤ 500 → ∃ p : ℕ, p.Prime ∧ n ^ 2 < p ∧ p < (n + 1) ^ 2
+BELEGT        Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R1.H2.R1.H2.R2.H2.R2.H1  offen=2  abgelehnt=1  ∀ p m r : ℕ, p ≤ 2 * (m / p ^ r % p) → p ^ (r + 1) ≤ 2 * (m % p ^ (r + 1))
+BELEGT        Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1.H2.R2.H2.R1.H1.R1.H1  offen=2  abgelehnt=1  ∀ p m r : ℕ, p ≤ 2 * (m / p ^ r % p) → p ^ (r + 1) ≤ 2 * (m % p ^ (r + 1))
+BELEGT        Erdos396.erdos_396.R3.H2.R2.H2.R3.H3.R1.H2.R2.H2.R1.H1.R1.H1  offen=2  abgelehnt=1  ∀ p m r : ℕ, p ≤ 2 * (m / p ^ r % p) → p ^ (r + 1) ≤ 2 * (m % p ^ (r + 1))
+BELEGT        oeis-a062251.R1.H1  offen=3  abgelehnt=1  ∀ n : ℕ, n ≤ 100 → 1 ≤ n → ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p + 1 = n * (q + 1)
+BELEGT        Erdos396.erdos_396.R3.H2.R3.H2.R3.H3.R1.H2.R2.H2.R1.H2.R1.H1  offen=2  abgelehnt=1  ∀ p n j : ℕ, p.Prime → 1 ≤ j → p ^ j ≤ 2 * (n % p ^ j) → j ≤ Nat.log p (2 * n)
+BELEGT        Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R2.H3.R3.H3  offen=2  abgelehnt=1  ∀ (a b : EuclideanSpace ℝ (Fin 2)), a ≠ b → ∀ c : ℝ, c ≠ 0 → a + c • (b - a) ≠ a
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H2  offen=3  abgelehnt=1  ∀ p e : ℕ, p.Prime → p ≠ 2 → p % 4 = 3 → Odd e → 2 ≤ (1 + p ^ e).factorization 2
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R3.H3.R2.H2  offen=3  abgelehnt=1  ∀ p e : ℕ, p.Prime → p ≠ 2 → p % 4 = 3 → Odd e → 2 ≤ (1 + p ^ e).factorization 2
+BELEGT        Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H2.R2.H2  offen=2  abgelehnt=1  ∀ p e : ℕ, p.Prime → p ≠ 2 → p % 4 = 3 → Odd e → 2 ≤ (1 + p ^ e).factorization 2
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R2.H2.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → padicValNat 2 n < n / 2 ^ padicValNat 2 n
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R1.H1.R2.H2.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → padicValNat 2 n < n / 2 ^ padicValNat 2 n

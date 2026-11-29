@@ -1,0 +1,83 @@
+# Aufgaben, die nie wieder angefragt werden (unlösbar, offen, zu groß oder dauerhaft blockiert).
+# Format: id<TAB>Grund. Einträge mit .* am Ende sind Präfixe.
+WrittenOnTheWallII.*	alle 20 known-Aufgaben bereits gelöst (u. a. GraphConjecture4.conjecture4)
+WrittenOnTheWallII.GraphConjecture31.conjecture31	nicht auf dem Desk (externer Lean-Beweis verlinkt)
+ConjugacyClassSizes.conjClassSizes_iff_sym_three_solvable	reported_solved_elsewhere (Zhang 1994), schon R1 und R2
+ConjugacyClassSizes.*	Klassifikationssätze, gesperrt bzw. bereits reduziert
+Erdos402.erdos_402	Grahams Vermutung, zu analytisch (Nutzerentscheid)
+LatinSquare.oddOrderLeq9LatinSquareTransversal	n=7,9 nicht per decide machbar
+Kourovka.8.8.kourovka_8_8a	braucht Osin-artige Gruppenkonstruktion
+SnakeInBox.snake_small_dimensions	Zertifikate bis Dimension 8 zu groß
+SnakeInBox.coil_small_dimensions	Zertifikate bis Dimension 8 zu groß
+Erdos985.erdos_985	Schranken für kleinste Primitivwurzel
+OeisA287616.conjecture	Satz von Sun, tief
+CarmichaelTotient.carchimaelTotient_bound	Rechnung bis 10^(10^10)
+Mills.mem_Ioo	braucht Riemann-Resultat
+Erdos1.erdos_1.variants.least_N_9	Minimalitätssuche
+Green14.W_3_*	van-der-Waerden-Zahlen, SAT-Größe
+RamseyNumbers.*	Ramsey-Zahlen, SAT-Größe
+Constant14.*	Busy Beaver
+DiophantineTuple.noIntegralDiophantineFiveTuple	tief
+OeisA212496.*	offene Vermutungen
+CramerConjecture.cramer_conjecture.variants.baker_harman_pintz	analytisch
+EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le	elliptische Kurven
+Erdos10.erdos_10.variants.gallagher	analytisch
+Erdos1057.*	Carmichael-Zahlen, analytisch
+Erdos1081.erdos_1081.variants.blomer_granville	analytisch
+Erdos1086.erdos_1086.variants.raz_sharir	tiefe Inzidenzgeometrie
+Erdos1107.erdos_1107.variants.two	Heath-Brown, analytisch
+Erdos1162.*	asymptotisch
+Erdos210.erdos_210.variants.green_tao	tief
+Erdos325.erdos_325.variants.wooley	analytisch
+Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero	Hausdorff-Dimension
+oeis-a144841	Aussage nicht treu formalisierbar (widerlegte Geometrie-Vermutung)
+Green65.green_65.variants.prime_minus_one	braucht Greens Potenzersparnis-Fourieranalyse, tief
+Erdos402.erdos_402.variants.equality	Extremalfall-Charakterisierung, schon mehrere Reduktionen, tief
+Erdos968.erdos_968.variants.infinite_increasingTriples	braucht Ford-Maynard-Tao, schon R1/R2
+Erdos968.erdos_968.variants.infinite_decreasingTriples	braucht Maynard, schon R1/R2
+Erdos60.erdos_60.variants.two_copies	extremale Graphentheorie, tief, schon R1
+oeis-a378312	Brief meldet bereits gelöst/proof_pending, Möbius-Leiter-Schnitte aufwendig
+oeis-a396354	Brief meldet bereits gelöst/proof_pending, 3-SAT-Zählung groß
+oeis-a121177	Brief meldet bereits gelöst/proof_pending, Katapolyoktagone nicht elementar
+oeis-a245595	Teil (ii) Bell-Zahlen offen, nur Teil (i) widerlegt (n=20239789)
+oeis-a401365	Gegenbeispiel jenseits 3*10^6, kein decide-Beweis; Brief: solved/pending
+oeis-a092291	Ziel falsch, Gegenbeispiel p=6449 (Bernoulli-Zaehler riesig), nicht kernel-tauglich
+mo-415812	Chabauty/Picard-Kurve, tief
+oeis-a362527	braucht Primluecken-Schranke, nicht elementar
+oeis-a396911	Phyllotaxis-Spaziergang, asymptotisch/unklar
+oeis-a030063	Diophantische Fuenftupel, tief
+Erdos92.erdos_92.variants.weak	Einheitsabstand, tief
+Erdos90.erdos_90.variants.sawin_explicit	Sawin-Konstruktion, tief
+erdos-371.R2.H2	asymptotische Unabhängigkeit glatter Zahlen, analytisch
+Erdos633.erdos_633	Antwort-Def ist sorry, Aequivalenz nicht sinnvoll in Teile zerlegbar
+Erdos857.erdos_857	Antwort-Def sorry, Asymptotik ohne natuerliche Teilaussagen
+Erdos321.erdos_321	Antwort-Def sorry, kein Split
+SquarePacking.least_twenty_one_circle_packing_in_square	Antwort-Def sorry (IsLeast ohne Wert), kein Split
+Erdos623.erdos_623	Offene Ja/Nein-Frage, kein natuerlicher Split, Wahrheit unklar
+Erdos416.erdos_416.variants.Maier_Pomerance	Konstante ist sorry-Def, Konjunkt nicht unabhaengig formulierbar
+Erdos697.erdos_697.parts.i	Einzelner Grenzwert, kein Split
+Erdos697.erdos_697.parts.ii	Einzelner Grenzwert, kein Split
+Erdos961.erdos_961.variants.erdos_upper_bound	Asymptotische Abschaetzung ohne Split
+Erdos813.erdos_813.variants.erdos_hajnal	Bereits in zwei Haelften reduziert (R1)
+Erdos504.erdos_504.variants.sendov	Bereits reduziert (R1)
+Erdos408.erdos_408.parts.i	Existenzaussage, kein unabhaengiger Split
+oeis-a046747.R1.H2.R1.H1	Singularität zufälliger 0/1-Matrizen, asymptotisch tief
+LonelyRunnerConjecture.lonely_runner_conjecture.R1.H2	Lonely Runner bis k=7, zu umfangreich
+oeis-a204844.R1.H1	bereits gelöst (PR #878)
+Erdos151.erdos_151.variants.cliqueFree_four.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2	Ramsey R(3,8) ≤ 28, rechnerisch zu groß
+oeis-a373443.R1.H1	Nicht-Praktikabilität von ~800 Zahlen, zu groß für den Kernel
+oeis-a064591.R1.H2	Kind-PR-offen
+oeis-a064591.R1.H1	Kind-PR-offen
+oeis-a007366.R1.H1	Carmichael-artig-offen
+oeis-a007366.R1.H2	Carmichael-artig-offen
+oeis-a068869.R1.H1	Brocard-artig-offen
+oeis-a000215.R1.H3.R1.H1	kein-kurzer-Beweis
+oeis-a060318.R2.H2	zu-schwer
+oeis-a114646	Loesung und Reduktion existieren bereits
+OeisA230507.conjecture_2	Sun-Vermutung über Primzahldarstellungen, offen
+OeisA218656.conjecture_2	Sun-Primzahlvermutung, offen
+oeis-a091984	Hilliard-Vermutung (π/li-Iteration für alle 10^n), offen
+oeis-a086642	Nullstellen in Charaktertafeln von S_n, Forschungsniveau
+oeis-a107740	Generatoren von Primzahlen beschränkt, offene Vermutung
+oeis-a174490	Nenner von exp-Koeffizienten, tiefe 2-adische Analyse
+oeis-a179967	Permutationszählung mit Erzeugendenfunktion für alle n, zu groß

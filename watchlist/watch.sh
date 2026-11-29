@@ -15,8 +15,20 @@ count() {  # count <extra qualifiers> <id> -> Anzahl offener PRs mit Titel <id> 
     --jq '.items[].title' 2>/dev/null | sed -E 's/^(Proof: |proof: |Prove )//' | grep -cE "^${2//./\\.}(\$|\\.R)"
 }
 
+NEVER="$(dirname "$0")/nie-wieder.txt"
+never() {  # never <id> -> wahr, wenn die Aufgabe in nie-wieder.txt steht (Präfixe mit .* oder _*)
+  [ -f "$NEVER" ] || return 1
+  grep -v '^#' "$NEVER" | cut -f1 | while read -r n; do
+    case "$n" in
+      *'*') [[ "$1" == "${n%\*}"* ]] && echo hit ;;
+      *) [[ "$1" == "$n" ]] && echo hit ;;
+    esac
+  done | grep -q hit
+}
+
 grep -v '^#' "$LIST" | while IFS=$'\t' read -r id kind note; do
   [ -n "$id" ] || continue
+  never "$id" && continue
   open=$(count "" "$id"); sleep 3
   failed=$(count "REJECTED" "$id" "in:title,comments"); sleep 3
   desk=$(curl -s -m 30 "https://lefttosolve.com/api/problems/$id" | python3 -I -c '
