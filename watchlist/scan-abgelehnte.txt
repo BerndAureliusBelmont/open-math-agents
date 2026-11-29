@@ -24,3 +24,14 @@ BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R3.H3.R2.H2  offen=3  abgel
 BELEGT        Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H2.R2.H2  offen=2  abgelehnt=1  ∀ p e : ℕ, p.Prime → p ≠ 2 → p % 4 = 3 → Odd e → 2 ≤ (1 + p ^ e).factorization 2
 BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H2.R3.H2.R2.H2.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → padicValNat 2 n < n / 2 ^ padicValNat 2 n
 BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R1.H1.R2.H2.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → padicValNat 2 n < n / 2 ^ padicValNat 2 n
+NUR-ABGELEHNT Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R3.H3.R1.H2  offen=1  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → padicValNat 2 n ≠ 4 ∧ padicValNat 2 n ≠ 5
+NUR-ABGELEHNT Erdos1052.erdos_1052.R3.H2.R1.H2.R2.H2.R3.H2.R3.H2.R1.H2  offen=1  abgelehnt=1  ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → padicValNat 2 n ≠ 4 ∧ padicValNat 2 n ≠ 5
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R1.H3.R3.H2  offen=2  abgelehnt=1  ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 1 F).totalDegree ≤ F.totalDegree
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3.H3.R3.H3  offen=2  abgelehnt=1  ∀ F : MvPolynomial (Fin 2) ℝ, (MvPolynomial.pderiv 0 F).totalDegree ≤ F.totalDegree
+BELEGT        Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R2.H2.R2.H1  offen=3  abgelehnt=1  ∀ p e : ℕ, p.Prime → p ≠ 2 → (Even e ∨ p % 4 = 1) → (1 + p ^ e).factorization 2 = 1
+BELEGT        oeis-a401368.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, n ≤ 300 → (2 < n → ∃ p q : ℕ, IsTwinPrime p ∧ IsCousinPrime q ∧ p + q = 2 * n)
+BELEGT        Erdos142.erdos_142.variants.lower.R41.H1.R3.H1  offen=3  abgelehnt=1  ∀ (N : ℕ) (A : Finset ℕ), A ⊆ Finset.Icc 1 N → A.card ^ 4 ≤ 2 * N * Finset.addEnergy A A
+BELEGT        oeis-a373615.R1.H1  offen=2  abgelehnt=1  ∀ c q : ℕ, IsPractical c → q.Prime → q ≤ (∑ d ∈ c.divisors, d) + 1 → IsPractical (c * q)
+BELEGT        oeis-a349661.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, n ≤ 200 → (0 < n → ∃ x y z w : ℕ, 2 * x ^ 4 + 2 * y ^ 2 + z ^ 2 + 4 ^ w = 2 * n)
+BELEGT        Erdos396.erdos_396.R1.H2.R2.H2.R2.H2.R1.H2.R1.H2.R2.H2.R2.H1  offen=2  abgelehnt=1  ∀ a b : ℕ, 0 < a → 0 < b → (∀ p : ℕ, p.Prime → a.factorization p ≤ b.factorization p) → a 
+BELEGT        oeis-a352628.R1.H1  offen=2  abgelehnt=1  ∀ n : ℕ, n ≤ 200 → ∃ a b c d : ℕ, n = a ^ 2 + 2 * b ^ 2 + c ^ 4 + 2 * d ^ 4 + 3 * c ^ 2 * 
