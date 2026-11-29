@@ -1,0 +1,51 @@
+# id	art	notiz
+oeis-a348033.R1.H1	step	Gerade superperfekte Zahlen sind Zweierpotenzen (Suryanarayana), ca. 60-100 Zeilen
+Erdos396.erdos_396.R2.H2.R1.H2.R2.H3.R2.H2.R1.H1.R2.H1	step	Ziffernlemma zur Basis p, Induktion über j
+Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R2.H1.R2.H1.R3.H1	step	Ziffernlemma zur Basis p (Geschwister)
+Erdos396.erdos_396.R2.H2.R1.H2.R2.H3.R2.H2.R2.H2.R1.H1	step	Ziffernlemma zur Basis p (Geschwister)
+Erdos396.erdos_396.R3.H2.R3.H2.R1.H2.R2.H2.R4.H1.R1.H1	step	Ziffernlemma zur Basis p (Geschwister)
+oeis-a095303.R1.H2.R1.H2	step	x^2 ≠ y^m + 2, Restklassen mod 8
+mse-548549.R1.H1	step	ddd...d + 1 ist nie ein Quadrat, Kongruenzen mod 4, 5, 8
+oeis-a373611.R1.H1	step	Abschluss praktischer Zahlen unter m*q mit q ≤ σ(m)+1
+oeis-a373633.R1.H1	step	wie oeis-a373611.R1.H1
+oeis-a262242.R1.H2	step	2^(2m+1) + 2^b + 1 ist kein Quadrat, elementare Faktorisierung
+oeis-a001570.R1.H2	step	elementare Diophantik
+oeis-a006946.R2.H1	step	Zählidentität Halsketten/Unabhängigkeitszahl (Reduktion .R1 offen)
+oeis-a002414	open	Erzeugende Funktion, Koeffizientenvergleich eines kubischen Polynoms
+oeis-a000382	open	lineare Rekursion, Induktion
+oeis-a055278	open	Erzeugende Funktion einer Quasi-Polynomfolge, mittel
+oeis-a000698	open	Balas Rekursion über Doppelfakultäten, ca. 150 Zeilen
+oeis-a101312	open	falsch: Widerlegung über 400-Jahre-Periode (688 vs 685 Dreizehnte)
+oeis-a216496.R1.H1	step	a 25 = 557, endliche Rechnung
+oeis-a354246.R1.H1	step	∀ n, A n ≠ 0
+oeis-a108068.R1.H1	step	6 ∈ Set.range a, Rechnung
+Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H3.R1.H2.R1.H3.R1.H2.R1.H2	step	trivial (archimedisch)
+Erdos101.erdos_101.R1.H2.R1.H2.R1.H1.R3.H3.R2.H3	step	trivial (∀ a : ℕ, 0 ≤ a)
+Erdos697.erdos_697.variants.delta_lt	known	mathematisch leicht, aber upstream blockiert (density_exists ist sorry), wartet auf formal-conjectures PR #8550
+# --- Nische: nur abgelehnte offene PRs (Stand 29.11. 23:10 UTC) ---
+Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R1.H2.R3.H2	step	Teilerfremdheit, Nat.coprime_add_self_left (letzte PR-Aktivität 2026-11-29T15:51)
+Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H2.R3.H1	step	Teilerfremdheit, Nat.coprime_add_self_left (letzte PR-Aktivität 2026-11-29T22:39)
+Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1	step	Restrechnung, Nat.ModEq (letzte PR-Aktivität 2026-11-29T14:50)
+Erdos396.erdos_396.R2.H2.R3.H2.R4.H2.R2.H1.R1.H1	step	Restrechnung, Nat.ModEq (letzte PR-Aktivität 2026-11-29T16:11)
+Erdos396.erdos_396.R1.H2.R1.H2.R1.H2.R3.H3.R1.H1.R1.H1	step	Nat.squarefree_iff_prime_squarefree (letzte PR-Aktivität 2026-11-29T15:33)
+Erdos396.erdos_396.R3.H2.R1.H2.R1.H2.R1.H2.R2.H1	step	Ganzzahlige Division, Nat.div_add_mod (letzte PR-Aktivität 2026-11-29T16:23)
+Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R3.H3.R2.H3	step	ungerade, factorization_eq_zero (letzte PR-Aktivität 2026-11-29T20:28)
+Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R1.H2.R1.H2.R2.H2.R2.H1	step	Ziffernabschätzung zur Basis p (letzte PR-Aktivität 2026-11-29T16:11)
+Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1.H2.R2.H2.R1.H1.R1.H1	step	Ziffernabschätzung zur Basis p (letzte PR-Aktivität 2026-11-29T16:37)
+Erdos396.erdos_396.R3.H2.R2.H2.R3.H3.R1.H2.R2.H2.R1.H1.R1.H1	step	Ziffernabschätzung zur Basis p (letzte PR-Aktivität 2026-11-29T16:34)
+Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R2.H3.R3.H3	step	lineare Algebra, smul_ne_zero (letzte PR-Aktivität 2026-11-29T17:13)
+Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H2	step	4 teilt 1 + p^e, Restklassen mod 4 (letzte PR-Aktivität 2026-11-29T22:44)
+Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R3.H3.R2.H2	step	4 teilt 1 + p^e, Restklassen mod 4 (letzte PR-Aktivität 2026-11-29T22:48)
+Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H2.R2.H2	step	4 teilt 1 + p^e, Restklassen mod 4 (letzte PR-Aktivität 2026-11-29T20:25)
+Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R2.H2.R2.H1	step	1 + p^e ≡ 2 mod 4 (letzte PR-Aktivität 2026-11-29T21:51)
+Erdos396.erdos_396.R1.H2.R2.H2.R2.H2.R1.H2.R1.H2.R2.H2.R2.H1	step	Nat.factorization_le_iff_dvd (letzte PR-Aktivität 2026-11-29T16:15)
+Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H3.R3.H2	step	linarith (letzte PR-Aktivität 2026-11-29T22:34)
+Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R2.H3.R2.H3	step	linarith (letzte PR-Aktivität 2026-11-29T22:50)
+Erdos396.erdos_396.R1.H2.R1.H3.R3.H1.R3.H3.R1.H2.R2.H1	step	Induktion über L, factorization_mul (letzte PR-Aktivität 2026-11-29T15:20)
+Erdos1052.erdos_1052.R2.H2.R3.H1.R3.H2.R2.H1.R2.H2	step	Restklassen mod 3 (letzte PR-Aktivität 2026-11-29T22:14)
+Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R4.H2.R3.H2	step	Division mit Rest (letzte PR-Aktivität 2026-11-29T19:11)
+Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3.H3.R2.H2	step	Finset-Kardinalitäten, card_union_of_disjoint (letzte PR-Aktivität 2026-11-29T22:50)
+Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R2.H3.R2.H2	step	Finset-Kardinalitäten, card_union_of_disjoint (letzte PR-Aktivität 2026-11-29T22:50)
+Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H2.R1.H2.R1.H1	step	Finset-Kardinalitäten, card_union_of_disjoint (letzte PR-Aktivität 2026-11-29T15:21)
+Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H2.R3.H2.R1.H1	step	Finset-Kardinalitäten, card_union_of_disjoint (letzte PR-Aktivität 2026-11-29T15:35)
+Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3.H3.R2.H1	step	Finset-Kardinalitäten, card_union_of_disjoint (letzte PR-Aktivität 2026-11-29T16:55)

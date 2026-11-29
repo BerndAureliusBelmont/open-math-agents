@@ -1,0 +1,26 @@
+BELEGT        Erdos1052.erdos_1052.R1.H2.R1.H1.R2.H1.R1.H2.R3.H2  offen=12  abgelehnt=2  Teilerfremdheit, Nat.
+BELEGT        Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R3.H2.R3.H1  offen=3  abgelehnt=1  Teilerfremdheit, Nat.c
+BELEGT        Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R1.H2.R1.H2.R1.H1.R1.H1  offen=8  abgelehnt=1  Restrechnung
+BELEGT        Erdos396.erdos_396.R2.H2.R3.H2.R4.H2.R2.H1.R1.H1  offen=2  abgelehnt=1  Restrechnung, Nat.ModEq 
+BELEGT        Erdos396.erdos_396.R1.H2.R1.H2.R1.H2.R3.H3.R1.H1.R1.H1  offen=2  abgelehnt=1  Nat.squarefree_iff
+BELEGT        Erdos396.erdos_396.R3.H2.R1.H2.R1.H2.R1.H2.R2.H1  offen=5  abgelehnt=1  Ganzzahlige Division, Na
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R3.H3.R2.H3  offen=3  abgelehnt=1  ungerade, factorizatio
+BELEGT        Erdos396.erdos_396.R2.H2.R2.H2.R2.H2.R1.H2.R1.H2.R2.H2.R2.H1  offen=2  abgelehnt=1  Ziffernabsch
+BELEGT        Erdos396.erdos_396.R3.H2.R2.H2.R2.H3.R1.H2.R2.H2.R1.H1.R1.H1  offen=2  abgelehnt=1  Ziffernabsch
+BELEGT        Erdos396.erdos_396.R3.H2.R2.H2.R3.H3.R1.H2.R2.H2.R1.H1.R1.H1  offen=2  abgelehnt=1  Ziffernabsch
+BELEGT        Erdos101.erdos_101.R3.H2.R2.H2.R1.H2.R2.H3.R3.H3  offen=2  abgelehnt=1  lineare Algebra, smul_ne
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H1.R1.H1.R2.H3.R2.H2  offen=3  abgelehnt=1  4 teilt 1 + p^e, Restk
+BELEGT        Erdos1052.erdos_1052.R2.H1.R1.H2.R2.H2.R3.H3.R2.H2  offen=3  abgelehnt=1  4 teilt 1 + p^e, Restk
+BELEGT        Erdos1052.erdos_1052.R2.H1.R3.H2.R1.H1.R2.H2.R2.H2  offen=2  abgelehnt=1  4 teilt 1 + p^e, Restk
+BELEGT        Erdos1052.erdos_1052.R2.H2.R2.H1.R2.H1.R2.H2.R2.H1  offen=3  abgelehnt=1  1 + p^e ≡ 2 mod 4 (l
+BELEGT        Erdos396.erdos_396.R1.H2.R2.H2.R2.H2.R1.H2.R1.H2.R2.H2.R2.H1  offen=2  abgelehnt=1  Nat.factoriz
+BELEGT        Erdos101.erdos_101.R2.H1.R1.H1.R2.H2.R3.H3.R3.H2  offen=3  abgelehnt=1  linarith (letzte PR-Akti
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R2.H3.R2.H3  offen=2  abgelehnt=1  linarith (letzte PR-Akti
+BELEGT        Erdos396.erdos_396.R1.H2.R1.H3.R3.H1.R3.H3.R1.H2.R2.H1  offen=3  abgelehnt=1  Induktion über L,
+BELEGT        Erdos1052.erdos_1052.R2.H2.R3.H1.R3.H2.R2.H1.R2.H2  offen=2  abgelehnt=1  Restklassen mod 3 (let
+BELEGT        Erdos396.erdos_396.R2.H2.R2.H2.R1.H2.R4.H2.R3.H2  offen=2  abgelehnt=1  Division mit Rest (letzt
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3.H3.R2.H2  offen=2  abgelehnt=1  Finset-Kardinalitäten, 
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H2.R2.H3.R2.H2  offen=2  abgelehnt=1  Finset-Kardinalitäten, 
+BELEGT        Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H2.R1.H2.R1.H1  offen=2  abgelehnt=1  Finset-Kardinalit�
+BELEGT        Erdos101.erdos_101.R1.H1.R1.H1.R1.H2.R2.H2.R3.H2.R1.H1  offen=3  abgelehnt=1  Finset-Kardinalit�
+BELEGT        Erdos101.erdos_101.R3.H2.R1.H2.R2.H1.R3.H3.R2.H1  offen=3  abgelehnt=1  Finset-Kardinalitäten, 

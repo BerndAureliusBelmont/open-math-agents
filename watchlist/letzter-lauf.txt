@@ -1,0 +1,23 @@
+BELEGT        oeis-a348033.R1.H1  offen=4  abgelehnt=0  Gerade superperfekte Zahlen sind Zweierpotenzen (Suryanarayana), ca. 60-100 Zeilen
+BELEGT        Erdos396.erdos_396.R2.H2.R1.H2.R2.H3.R2.H2.R1.H1.R2.H1  offen=2  abgelehnt=0  Ziffernlemma zur Basis p, Induktion über j
+GELÖST       Erdos396.erdos_396.R1.H2.R1.H2.R2.H2.R2.H1.R2.H1.R3.H1  offen=1  abgelehnt=0  Ziffernlemma zur Basis p (Geschwister)
+GELÖST       Erdos396.erdos_396.R2.H2.R1.H2.R2.H3.R2.H2.R2.H2.R1.H1  offen=1  abgelehnt=0  Ziffernlemma zur Basis p (Geschwister)
+BELEGT        Erdos396.erdos_396.R3.H2.R3.H2.R1.H2.R2.H2.R4.H1.R1.H1  offen=1  abgelehnt=0  Ziffernlemma zur Basis p (Geschwister)
+BELEGT        oeis-a095303.R1.H2.R1.H2  offen=3  abgelehnt=0  x^2 ≠ y^m + 2, Restklassen mod 8
+BELEGT        mse-548549.R1.H1  offen=1  abgelehnt=0  ddd...d + 1 ist nie ein Quadrat, Kongruenzen mod 4, 5, 8
+BELEGT        oeis-a373611.R1.H1  offen=1  abgelehnt=0  Abschluss praktischer Zahlen unter m*q mit q ≤ σ(m)+1
+BELEGT        oeis-a373633.R1.H1  offen=1  abgelehnt=0  wie oeis-a373611.R1.H1
+BELEGT        oeis-a262242.R1.H2  offen=1  abgelehnt=0  2^(2m+1) + 2^b + 1 ist kein Quadrat, elementare Faktorisierung
+BELEGT        oeis-a001570.R1.H2  offen=1  abgelehnt=0  elementare Diophantik
+BELEGT        oeis-a006946.R2.H1  offen=1  abgelehnt=0  Zählidentität Halsketten/Unabhängigkeitszahl (Reduktion .R1 offen)
+GELÖST       oeis-a002414  offen=1  abgelehnt=0  Erzeugende Funktion, Koeffizientenvergleich eines kubischen Polynoms
+GELÖST       oeis-a000382  offen=3  abgelehnt=0  lineare Rekursion, Induktion
+GELÖST       oeis-a055278  offen=2  abgelehnt=0  Erzeugende Funktion einer Quasi-Polynomfolge, mittel
+GELÖST       oeis-a000698  offen=1  abgelehnt=0  Balas Rekursion über Doppelfakultäten, ca. 150 Zeilen
+BELEGT        oeis-a101312  offen=1  abgelehnt=0  falsch: Widerlegung über 400-Jahre-Periode (688 vs 685 Dreizehnte)
+BELEGT        oeis-a216496.R1.H1  offen=2  abgelehnt=0  a 25 = 557, endliche Rechnung
+BELEGT        oeis-a354246.R1.H1  offen=2  abgelehnt=0  ∀ n, A n ≠ 0
+BELEGT        oeis-a108068.R1.H1  offen=3  abgelehnt=0  6 ∈ Set.range a, Rechnung
+BELEGT        Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H3.R1.H4.R1.H2.R1.H3.R1.H2.R1.H3.R1.H2.R1.H2  offen=3  abgelehnt=0  trivial (archimedisch)
+BELEGT        Erdos101.erdos_101.R1.H2.R1.H2.R1.H1.R3.H3.R2.H3  offen=2  abgelehnt=0  trivial (∀ a : ℕ, 0 ≤ a)
+BELEGT        Erdos697.erdos_697.variants.delta_lt  offen=2  abgelehnt=0  mathematisch leicht, aber upstream blockiert (density_exists ist sorry), wartet auf formal-conjectures PR #8550
