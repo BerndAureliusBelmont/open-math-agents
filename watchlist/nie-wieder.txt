@@ -1,0 +1,432 @@
+# Aufgaben, die nie wieder angefragt werden (unlösbar, offen, zu groß oder dauerhaft blockiert).
+# Format: id<TAB>Grund. Einträge mit .* am Ende sind Präfixe.
+WrittenOnTheWallII.*	alle 20 known-Aufgaben bereits gelöst (u. a. GraphConjecture4.conjecture4)
+WrittenOnTheWallII.GraphConjecture31.conjecture31	nicht auf dem Desk (externer Lean-Beweis verlinkt)
+ConjugacyClassSizes.conjClassSizes_iff_sym_three_solvable	reported_solved_elsewhere (Zhang 1994), schon R1 und R2
+ConjugacyClassSizes.*	Klassifikationssätze, gesperrt bzw. bereits reduziert
+Erdos402.erdos_402	Grahams Vermutung, zu analytisch (Nutzerentscheid)
+LatinSquare.oddOrderLeq9LatinSquareTransversal	n=7,9 nicht per decide machbar
+Kourovka.8.8.kourovka_8_8a	braucht Osin-artige Gruppenkonstruktion
+SnakeInBox.snake_small_dimensions	Zertifikate bis Dimension 8 zu groß
+SnakeInBox.coil_small_dimensions	Zertifikate bis Dimension 8 zu groß
+Erdos985.erdos_985	Schranken für kleinste Primitivwurzel
+OeisA287616.conjecture	Satz von Sun, tief
+CarmichaelTotient.carchimaelTotient_bound	Rechnung bis 10^(10^10)
+Mills.mem_Ioo	braucht Riemann-Resultat
+Erdos1.erdos_1.variants.least_N_9	Minimalitätssuche
+Green14.W_3_*	van-der-Waerden-Zahlen, SAT-Größe
+RamseyNumbers.*	Ramsey-Zahlen, SAT-Größe
+Constant14.*	Busy Beaver
+DiophantineTuple.noIntegralDiophantineFiveTuple	tief
+OeisA212496.*	offene Vermutungen
+CramerConjecture.cramer_conjecture.variants.baker_harman_pintz	analytisch
+EllipticCurveRank.RatEllipticCurve.goldfeld_conjecture.variants.two_le	elliptische Kurven
+Erdos10.erdos_10.variants.gallagher	analytisch
+Erdos1057.*	Carmichael-Zahlen, analytisch
+Erdos1081.erdos_1081.variants.blomer_granville	analytisch
+Erdos1086.erdos_1086.variants.raz_sharir	tiefe Inzidenzgeometrie
+Erdos1107.erdos_1107.variants.two	Heath-Brown, analytisch
+Erdos1162.*	asymptotisch
+Erdos210.erdos_210.variants.green_tao	tief
+Erdos325.erdos_325.variants.wooley	analytisch
+Bugeaud08.problem_10_8.variants.exceptional_set_dimH_zero	Hausdorff-Dimension
+oeis-a144841	Aussage nicht treu formalisierbar (widerlegte Geometrie-Vermutung)
+Green65.green_65.variants.prime_minus_one	braucht Greens Potenzersparnis-Fourieranalyse, tief
+Erdos402.erdos_402.variants.equality	Extremalfall-Charakterisierung, schon mehrere Reduktionen, tief
+Erdos968.erdos_968.variants.infinite_increasingTriples	braucht Ford-Maynard-Tao, schon R1/R2
+Erdos968.erdos_968.variants.infinite_decreasingTriples	braucht Maynard, schon R1/R2
+Erdos60.erdos_60.variants.two_copies	extremale Graphentheorie, tief, schon R1
+oeis-a378312	Brief meldet bereits gelöst/proof_pending, Möbius-Leiter-Schnitte aufwendig
+oeis-a396354	Brief meldet bereits gelöst/proof_pending, 3-SAT-Zählung groß
+oeis-a121177	Brief meldet bereits gelöst/proof_pending, Katapolyoktagone nicht elementar
+oeis-a245595	Teil (ii) Bell-Zahlen offen, nur Teil (i) widerlegt (n=20239789)
+oeis-a401365	Gegenbeispiel jenseits 3*10^6, kein decide-Beweis; Brief: solved/pending
+oeis-a092291	Ziel falsch, Gegenbeispiel p=6449 (Bernoulli-Zaehler riesig), nicht kernel-tauglich
+mo-415812	Chabauty/Picard-Kurve, tief
+oeis-a362527	braucht Primluecken-Schranke, nicht elementar
+oeis-a396911	Phyllotaxis-Spaziergang, asymptotisch/unklar
+oeis-a030063	Diophantische Fuenftupel, tief
+Erdos92.erdos_92.variants.weak	Einheitsabstand, tief
+Erdos90.erdos_90.variants.sawin_explicit	Sawin-Konstruktion, tief
+erdos-371.R2.H2	asymptotische Unabhängigkeit glatter Zahlen, analytisch
+Erdos633.erdos_633	Antwort-Def ist sorry, Aequivalenz nicht sinnvoll in Teile zerlegbar
+Erdos857.erdos_857	Antwort-Def sorry, Asymptotik ohne natuerliche Teilaussagen
+Erdos321.erdos_321	Antwort-Def sorry, kein Split
+SquarePacking.least_twenty_one_circle_packing_in_square	Antwort-Def sorry (IsLeast ohne Wert), kein Split
+Erdos623.erdos_623	Offene Ja/Nein-Frage, kein natuerlicher Split, Wahrheit unklar
+Erdos416.erdos_416.variants.Maier_Pomerance	Konstante ist sorry-Def, Konjunkt nicht unabhaengig formulierbar
+Erdos697.erdos_697.parts.i	Einzelner Grenzwert, kein Split
+Erdos697.erdos_697.parts.ii	Einzelner Grenzwert, kein Split
+Erdos961.erdos_961.variants.erdos_upper_bound	Asymptotische Abschaetzung ohne Split
+Erdos813.erdos_813.variants.erdos_hajnal	Bereits in zwei Haelften reduziert (R1)
+Erdos504.erdos_504.variants.sendov	Bereits reduziert (R1)
+Erdos408.erdos_408.parts.i	Existenzaussage, kein unabhaengiger Split
+oeis-a046747.R1.H2.R1.H1	Singularität zufälliger 0/1-Matrizen, asymptotisch tief
+LonelyRunnerConjecture.lonely_runner_conjecture.R1.H2	Lonely Runner bis k=7, zu umfangreich
+oeis-a204844.R1.H1	bereits gelöst (PR #878)
+Erdos151.erdos_151.variants.cliqueFree_four.R1.H1.R1.H1.R1.H1.R1.H1.R1.H2	Ramsey R(3,8) ≤ 28, rechnerisch zu groß
+oeis-a373443.R1.H1	Nicht-Praktikabilität von ~800 Zahlen, zu groß für den Kernel
+oeis-a064591.R1.H2	Kind-PR-offen
+oeis-a064591.R1.H1	Kind-PR-offen
+oeis-a007366.R1.H1	Carmichael-artig-offen
+oeis-a007366.R1.H2	Carmichael-artig-offen
+oeis-a068869.R1.H1	Brocard-artig-offen
+oeis-a000215.R1.H3.R1.H1	kein-kurzer-Beweis
+oeis-a060318.R2.H2	zu-schwer
+oeis-a114646	Loesung und Reduktion existieren bereits
+OeisA230507.conjecture_2	Sun-Vermutung über Primzahldarstellungen, offen
+OeisA218656.conjecture_2	Sun-Primzahlvermutung, offen
+oeis-a091984	Hilliard-Vermutung (π/li-Iteration für alle 10^n), offen
+oeis-a086642	Nullstellen in Charaktertafeln von S_n, Forschungsniveau
+oeis-a107740	Generatoren von Primzahlen beschränkt, offene Vermutung
+oeis-a174490	Nenner von exp-Koeffizienten, tiefe 2-adische Analyse
+oeis-a179967	Permutationszählung mit Erzeugendenfunktion für alle n, zu groß
+Erdos142.erdos_142.variants.lower.R8.H2	falsch (r 4 3 = 3 > 2 ≥ r 3 3), Widerlegung von Schritten noch nicht freigeschaltet, bereits gemeldet in Issue #90409
+Erdos142.erdos_142.variants.lower.R20.H2	falsch, bereits gemeldet in Issue #69000 und #90409
+oeis-a267824.R1.H1	Binomialkongruenz modulo p^6 (Jacobsthal-Typ), zu tief
+Erdos1052.erdos_1052.R3.H2.R1.H2.R4.H2.R2.H1.R1.H1	von uns bewiesen, eingereicht als lefttosolve2/open-math-agents#126160
+Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R4.H2.R2.H1	von uns bewiesen, eingereicht als lefttosolve2/open-math-agents#126759
+Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R2.H2.R2.H2	von uns bewiesen, eingereicht als lefttosolve2/open-math-agents#126785
+Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R2.H2.R2.H4	Forschungskern (Widerspruch auf Teilkonfiguration), zu tief
+Green24.variants.conjecture.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+Green40.green_40.f_eq_one_for_all.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a014120.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a092940.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a116943.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a211995.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a238645.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a239330.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a239430.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a263998.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a338696.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a002110.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a093811.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a093811.R1.H3	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a238645.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a239330.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a239430.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a254687.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a263998.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a299537.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a338696.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+OeisA7468.conjecture.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a066888.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a254687.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a303363.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a306698.R1.H2.R1.H1	Surjektivität einer Recamán-artigen Folge, offen
+oeis-a343391.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a379399.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a390799.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a100949.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a274334.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+OpenQuantumProblem23.hasSICPOVM_58.R2.H2	analytische Pochhammer-Grenzwerte, zu tief
+oeis-a060324.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a373617.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+OeisA7013.conjecture.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a065406.R1.H1	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a065406.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+oeis-a306698.R1.H2.R1.H2	Surjektivität einer Recamán-artigen Folge, offen
+UntouchableNumber.unique_odd_untouchable_conjecture.R1.H2	offene Vermutung (Darstellung/Positivität für alle großen n oder Endlichkeit)
+Erdos535.erdos_535.variants.sunflower_strong.R2.H1	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+WieferichPrime.isWieferichPrime_iff.R1.H2	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+oeis-a054030.R1.H1	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+oeis-a383131.R1.H1	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+oeis-a000215.R1.H1	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+oeis-a000215.R2.H2	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+oeis-a383131.R1.H2	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+oeis-a383131.R1.H3	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+OeisA51903.conjecture1.R1.H2	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+oeis-a050412.R1.H3	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+oeis-a339929.R1.H1	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+Erdos101.erdos_101.R2.H1.R4.H2.R1.H2.R1.H2	Beweis fertig (lokal in oma-up/proofs), aber die Reduktion R2.H1.R4.H2.R1.H2.R1 kompiliert upstream nicht (Unknown identifier t in log_ratios, Zeile 59); erst nach Reparatur der Reduktion einreichbar
+Gilbreath.gilbreath_conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mse-95119.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a008848.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a384132.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a114783.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H1.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Selfridge.selfridge_seq_conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a131615.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R2.H1.R2.H1.R2.H3.R1.H3.R1.H4	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R2.H1.R2.H2.R2.H3.R1.H3.R1.H4	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R2.H1.R2.H2.R3.H3.R3.H3.R1.H4	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R2.H1.R3.H1.R2.H3.R1.H3.R1.H4	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R1.H3.R2.H4	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R2.H1.R3.H1.R3.H3.R3.H3.R1.H4	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R3.H2.R2.H2.R1.H3.R1.H2.R2.H4	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos853.erdos_853.parts.ii.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a023048.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a070247.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+opg-the-crossing-number-of-the-hypercube.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA233544.conjecture_1.R1.H1.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA233544.conjecture_1.R1.H1.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA7918.conjecture1.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mse-95119.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a110074.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a157409.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a201560.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a306431.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA234642.conjecture.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a060035.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a242030.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a242030.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a367857.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+MinimalPrime.base_seventeen_f19_family_minimal_prime_question.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a004277.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a088112.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a242030.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a351927.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+CramerConjecture.cramer_conjecture.variants.strict_bound.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+CunninghamChain.infinitely_many_firstKind_chains.R1.H2.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA945.every_prime_occurs.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a005117.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a072868.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a174326.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos412.erdos_412.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a006370.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos10.erdos_10.variants.granville_soundararajan_odd.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos470.erdos_470.parts.i.R3.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a223734.R1.H3.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+opg-what-is-the-largest-graph-of-positive-curvature.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a008848.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a020483.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos17.erdos_17.R1.H1.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+JugglerConjecture.juggler_conjecture.R2.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Kurepa.kurepa_conjecture.variants.gcd.R3.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a137996.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a246907.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Brocard.brocard_conjecture.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA34693.exists_k.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a006960.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a006960.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a309132.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a379724.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1160.erdos_1160.R1.H1.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1160.erdos_1160.R2.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1160.erdos_1160.variants.sum.R3.H1.R1.H2.R1.H3.R2.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Kurepa.kurepa_conjecture.variants.gcd.R3.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA109845.conjecture.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+PerfectNumbers.odd_perfect_number.lower_bound.R1.H1.R1.H1.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a137996.R1.H1.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a217494.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a217498.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a217621.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Arxiv.2110.04263.multiplicative_persistence_conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos483.erdos_483.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Mersenne.new_mersenne_conjecture.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA105020.conjecture.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA281976.conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA7406.conjecture.R1.H2.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a054030.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a211384.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos11.erdos_11.variants.two_pow_two.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos393.erdos_393.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Mersenne.squarefree_mersenne_of_prime.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a000009.R3.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a049997.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a069869.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a069869.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Brocard.brocard_conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA67599.conjecture.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mo-113959.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mo-280192.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a025064.R1.H2.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a037084.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a037084.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a037084.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a386885.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA261307.conjecture.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+WieferichPrime.isWieferichPrime_iff.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a151819.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a384132.R2.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a384132.R2.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a386885.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a386885.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a386885.R1.H4	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA105020.conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+arxiv-1807.06436.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mse-5097283.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a157409.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a211384.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a249061.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Andrica.andrica_conjecture.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R2.H2.R1.H2.R1.H2.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R3.H2.R1.H2.R4.H2.R2.H2.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+JugglerConjecture.juggler_conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+PerfectNumbers.odd_perfect_number.lower_bound.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+WallSunSun.infinite_isWallSunSunPrime.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a000009.R3.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a000009.R3.H4	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a003185.R2.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a284027.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a342916.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a379724.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Fermat.exists_fermat_not_squarefree.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA234642.conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a077766.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a110074.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a143224.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a143225.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a224363.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a279931.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a321084.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a352057.R1.H1.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA103151.conjecture.R1.H2.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA103151.conjecture.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mse-2751545.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a053728.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a072296.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a087942.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a221903.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a243957.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a282135.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Andrica.andrica_conjecture.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA167604.conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA7406.conjecture.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a067129.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a117971.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos470.erdos_470.parts.i.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos686.erdos_686.variants.twenty_five.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+LegendreConjecture.legendre_conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA41.noPowerPartitionNumber.R1.H1.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA41.noPowerPartitionNumber.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1053.erdos_1053.variants.guy.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+LychrelNumbers.no_lychrel_numbers_base10.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+PartitionParity.ahlgren.odd.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a001043.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a053001.R3.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a083339.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a083339.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a281622.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+wp-can-every-integer-be-written-as-a-sum-of-four-perfect-cubes.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA103151.conjecture.R1.H3.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA103151.conjecture.R1.H3.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mse-3587363.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a072341.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a108519.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a343973.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a343973.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+opg-are-different-notions-of-the-crossing-number-the-same.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+wpc-prouhet-tarry-escott.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos11.erdos_11.variants.not_four_dvd.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos409.erdos_409.parts.ii.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Green43.green_43.variants.general_exponent.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a127977.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1052.erdos_1052.R4.H1.R1.H3.R3.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a231725.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA110835.conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA110835.conjecture.R2.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mo-235576.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a007491.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a068869.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a089367.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+BealConjecture.beal_conjecture.R2.H2.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1053.erdos_1053.variants.guy.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos51.erdos_51.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+KaplanskyUInvariant.u_invariant_values.variants.two_pow_add_one.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA217785.conjecture_2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a051783.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a076445.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a085053.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Arxiv.1601.03081.crystals_components_unique.R3.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos373.erdos_373.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos410.erdos_410.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+PerfectNumbers.odd_perfect_number_conjecture.R1.H1.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a000959.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a051783.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a068494.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a076445.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a076445.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a095303.R1.H2.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a160595.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a231557.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a373867.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA262824.conjecture_4.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mo-297601.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a037065.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a072868.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a093328.R1.H2.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a257230.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a302983.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1053.erdos_1053.variants.guy.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos393.erdos_393.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA233864.conjecture_2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+PerfectNumbers.odd_perfect_number_conjecture.R1.H3.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a053001.R2.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a062251.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a087243.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a221902.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a224487.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a267824.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a281622.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a303429.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a350860.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos142.erdos_142.variants.lower.R32.H2.R1.H2.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos626.erdos_626.parts.i.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA110475.conjecture.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mo-46445.R1.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+mse-3219050.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a108519.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a261625.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos17.erdos_17.R2.H1	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Grimm.grimm_conjecture_weak.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA41.noPowerPartitionNumber.R1.H3	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA76495.conjecture.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a023048.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a053728.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a072296.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a215486.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a234429.R1.H1.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a234429.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a386703.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+Erdos1072.erdos_1072.parts.i.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+OeisA232194.conjecture_4.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a000225.R1.H1	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+oeis-a085495.R1.H2	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+oeis-a139804.R1.H2	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+oeis-a085264.R1.H4	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+oeis-a093811.R1.H1	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R3.H2.R1.H2	von uns bewiesen, Branch oma/Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R3.H2.R1.H2 im Fork, PR per Compare-Link
+Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R1.H2.R1.H2	U3-Zählsatz (verallgemeinertes von Neumann) für 4-APs, mehrere hundert Zeilen
+Erdos396.erdos_396.R2.H2.R1.H2.R1.H2.R4.H2.R3.H2	bewiesen, aber Konkurrenz-PR #91781 wurde vorher gemergt; nicht einreichen
+Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R3.H1.R2.H3	Fourier-/Gowers-Abschätzung über ZMod p, zu tief
+oeis-a217500.R1.H2	sieht aus wie oeis-a217498.R1.H2, aber f ist ein anderes Polynom; die Voraussetzung ist hier nicht leer, Rest ist eine offene Mersenne-Frage
+Erdos142.erdos_142.variants.lower.R4.H1.R7.H2.R2.H2.R2.H2.R1.H1	inzwischen upstream bewiesen
+mo-289832	Konkurrenz #94120 nur wegen fehlender Aussage abgelehnt, Beweis besteht lokal check.sh
+arxiv-1805.06848	Edge-statistics-Vermutung, Beweis (Martinsson u. a. 2019) viel zu lang
+mo-431487	Konkurrenz #131587 nach Merge der Aussage neu geprüft, Beweis besteht lokal check.sh
+oeis-a304239	unformalisiert (Mertens-Rekorde), PR ist nur eine Aussage-Datei
+oeis-a011848.R1.H2	überholt: Konkurrenz #141147 hat um 07:03 UTC korrigiert und ist geprüft (früher)
+oeis-a273021.R1.H1	eingereicht (Branch oma/oeis-a273021.R1.H1), Konkurrenz #94896 Lint-Fehler (Theoremname)
+oeis-a271778.R1.H1	eingereicht (Branch oma/oeis-a271778.R1.H1), Konkurrenz dogaozden Lint-Fehler
+oeis-a272084.R1.H1	eingereicht (Branch oma/oeis-a272084.R1.H1), Konkurrenz dogaozden Lint-Fehler
+oeis-a271665.R1.H1	eingereicht (Branch oma/oeis-a271665.R1.H1), Konkurrenz dogaozden Lint-Fehler
+oeis-a271714.R1.H1	überholt: ToshikiShimizu #143040 ist früher und geprüft; unseren PR #147924 schließen
+WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H2	überholt: Konkurrenz #142749 hat um 09:13 UTC eine schlanke Fassung nachgeschoben (früher)
+WeierstrassCurve.Affine.NumberField.weakBSD.R1.H2.R3.H2	Konkurrenz #142982 hat um 09:15 UTC eine schlanke Fassung nachgeschoben
+oeis-a306606.R1.H1	eingereicht (Branch oma/oeis-a306606.R1.H1), Konkurrenz dogaozden Lint-Fehler
+oeis-a228428.R1.H1	eingereicht (Branch oma/oeis-a228428.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a240712.R1.H1	eingereicht (Branch oma/oeis-a240712.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a249113.R1.H1	eingereicht (Branch oma/oeis-a249113.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a254690.R1.H1	eingereicht (Branch oma/oeis-a254690.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a273458.R1.H1	eingereicht (Branch oma/oeis-a273458.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a273568.R1.H1	eingereicht (Branch oma/oeis-a273568.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a304943.R1.H1	eingereicht (Branch oma/oeis-a304943.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a343460.R1.H1	eingereicht (Branch oma/oeis-a343460.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+Erdos142.erdos_142.variants.lower.R6.H2.R1.H1.R1.H3	Reduktion nicht auf main, Schritt nicht verfügbar
+Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1	Inzidenzgeometrie mit Asymptotik, Forschungsniveau
+Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R1.H2.R1.H2	Inzidenzgeometrie mit Asymptotik, Forschungsniveau
+Erdos101.erdos_101.R1.H1.R1.H1.R3.H2.R1.H2.R1.H2	Inzidenzgeometrie mit Asymptotik, Forschungsniveau
+oeis-a185046.R1.H1	eingereicht (Branch oma/oeis-a185046.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a212487.R1.H1	eingereicht (Branch oma/oeis-a212487.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+OeisA120424.conjecture2.R1.H1	falsch: für M = 14 gibt es kein n mit 14 < n ≤ 14
+oeis-a077510.R1.H1	eingereicht (Branch oma/oeis-a077510.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a232443.R1.H1	eingereicht (Branch oma/oeis-a232443.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a238570.R1.H1	eingereicht (Branch oma/oeis-a238570.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a239884.R1.H1	eingereicht (Branch oma/oeis-a239884.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a164735.R1.H1	allgemeine Aussage für alle n (Kaprekar-artig), kein endlicher Bereich; Konkurrenz bdolan02
+oeis-a221834	falsch (a(9)=111, Zählung 110 bei n=8), aber schon von #157068/#156756 beansprucht
+oeis-a237050	Fall k=3 echt offen (Normformen)
