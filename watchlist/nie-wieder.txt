@@ -428,3 +428,5 @@ oeis-a232443.R1.H1	eingereicht (Branch oma/oeis-a232443.R1.H1), Konkurrenz dogao
 oeis-a238570.R1.H1	eingereicht (Branch oma/oeis-a238570.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
 oeis-a239884.R1.H1	eingereicht (Branch oma/oeis-a239884.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
 oeis-a164735.R1.H1	allgemeine Aussage für alle n (Kaprekar-artig), kein endlicher Bereich; Konkurrenz bdolan02
+oeis-a221834	falsch (a(9)=111, Zählung 110 bei n=8), aber schon von #157068/#156756 beansprucht
+oeis-a237050	Fall k=3 echt offen (Normformen)

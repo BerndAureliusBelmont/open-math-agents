@@ -96,3 +96,4 @@ Erdos101.erdos_101.R1.H2.R1.H1.R3.H2.R1.H2.R1.H2.R1.H1	step	DUPLIKAT (pairs): Be
 Erdos101.erdos_101.R3.H2.R1.H2.R1.H2.R1.H3.R2.H2.R2.H2	step	DUPLIKAT (incid): Beweis fertig in Branch oma/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R2.H2.R2.H2 des Forks, nur Import/Namensraum anpassen
 Erdos1052.erdos_1052.R3.H2.R1.H2.R4.H2.R2.H2.R2.H1	step	DUPLIKAT (v2bal): Beweis fertig in Branch oma/Erdos1052.erdos_1052.R3.H2.R1.H2.R4.H2.R2.H1.R1.H1 des Forks, nur Import/Namensraum anpassen
 Erdos1052.erdos_1052.R3.H2.R1.H2.R1.H2.R3.H3.R2.H1	step	DUPLIKAT (v2bal): Beweis fertig in Branch oma/Erdos1052.erdos_1052.R3.H2.R1.H2.R4.H2.R2.H1.R1.H1 des Forks, nur Import/Namensraum anpassen
+oeis-a342645	Aussage	Beweisskizze fertig (Diagonalen als Polynome vom Grad 2m, Leitkoeffizient 1/(2^m m!)); nur angehen, wenn PRs #102485 und #81343 mit echtem Grund abgelehnt werden
