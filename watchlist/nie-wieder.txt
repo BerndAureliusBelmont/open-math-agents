@@ -399,7 +399,7 @@ mo-289832	Konkurrenz #94120 nur wegen fehlender Aussage abgelehnt, Beweis besteh
 arxiv-1805.06848	Edge-statistics-Vermutung, Beweis (Martinsson u. a. 2019) viel zu lang
 mo-431487	Konkurrenz #131587 nach Merge der Aussage neu geprüft, Beweis besteht lokal check.sh
 oeis-a304239	unformalisiert (Mertens-Rekorde), PR ist nur eine Aussage-Datei
-oeis-a011848.R1.H2	eingereicht (Branch oma/oeis-a011848.R1.H2), Konkurrenz #141147 wegen mehrerer Dateien abgelehnt
+oeis-a011848.R1.H2	überholt: Konkurrenz #141147 hat um 07:03 UTC korrigiert und ist geprüft (früher)
 oeis-a273021.R1.H1	eingereicht (Branch oma/oeis-a273021.R1.H1), Konkurrenz #94896 Lint-Fehler (Theoremname)
 oeis-a271778.R1.H1	eingereicht (Branch oma/oeis-a271778.R1.H1), Konkurrenz dogaozden Lint-Fehler
 oeis-a272084.R1.H1	eingereicht (Branch oma/oeis-a272084.R1.H1), Konkurrenz dogaozden Lint-Fehler
