@@ -420,3 +420,6 @@ Erdos142.erdos_142.variants.lower.R6.H2.R1.H1.R1.H3	Reduktion nicht auf main, Sc
 Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1	Inzidenzgeometrie mit Asymptotik, Forschungsniveau
 Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R1.H2.R1.H2	Inzidenzgeometrie mit Asymptotik, Forschungsniveau
 Erdos101.erdos_101.R1.H1.R1.H1.R3.H2.R1.H2.R1.H2	Inzidenzgeometrie mit Asymptotik, Forschungsniveau
+oeis-a185046.R1.H1	eingereicht (Branch oma/oeis-a185046.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a212487.R1.H1	eingereicht (Branch oma/oeis-a212487.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+OeisA120424.conjecture2.R1.H1	falsch: für M = 14 gibt es kein n mit 14 < n ≤ 14
