@@ -427,3 +427,4 @@ oeis-a077510.R1.H1	eingereicht (Branch oma/oeis-a077510.R1.H1), Konkurrenz dogao
 oeis-a232443.R1.H1	eingereicht (Branch oma/oeis-a232443.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
 oeis-a238570.R1.H1	eingereicht (Branch oma/oeis-a238570.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
 oeis-a239884.R1.H1	eingereicht (Branch oma/oeis-a239884.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a164735.R1.H1	allgemeine Aussage für alle n (Kaprekar-artig), kein endlicher Bereich; Konkurrenz bdolan02
