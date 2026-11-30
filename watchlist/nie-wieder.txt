@@ -405,3 +405,4 @@ oeis-a271778.R1.H1	eingereicht (Branch oma/oeis-a271778.R1.H1), Konkurrenz dogao
 oeis-a272084.R1.H1	eingereicht (Branch oma/oeis-a272084.R1.H1), Konkurrenz dogaozden Lint-Fehler
 oeis-a271665.R1.H1	eingereicht (Branch oma/oeis-a271665.R1.H1), Konkurrenz dogaozden Lint-Fehler
 oeis-a271714.R1.H1	eingereicht (Branch oma/oeis-a271714.R1.H1), Konkurrenz dogaozden Lint-Fehler
+WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H2	eingereicht (Branch oma/WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H2), gemergter Q-Beweis wiederverwendet, Konkurrenz #142749 zu groß
