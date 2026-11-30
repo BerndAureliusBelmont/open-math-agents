@@ -416,3 +416,7 @@ oeis-a273458.R1.H1	eingereicht (Branch oma/oeis-a273458.R1.H1), Konkurrenz dogao
 oeis-a273568.R1.H1	eingereicht (Branch oma/oeis-a273568.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
 oeis-a304943.R1.H1	eingereicht (Branch oma/oeis-a304943.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
 oeis-a343460.R1.H1	eingereicht (Branch oma/oeis-a343460.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+Erdos142.erdos_142.variants.lower.R6.H2.R1.H1.R1.H3	Reduktion nicht auf main, Schritt nicht verfügbar
+Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R1.H2.R1.H1	Inzidenzgeometrie mit Asymptotik, Forschungsniveau
+Erdos101.erdos_101.R1.H1.R1.H1.R2.H2.R1.H2.R1.H2	Inzidenzgeometrie mit Asymptotik, Forschungsniveau
+Erdos101.erdos_101.R1.H1.R1.H1.R3.H2.R1.H2.R1.H2	Inzidenzgeometrie mit Asymptotik, Forschungsniveau
