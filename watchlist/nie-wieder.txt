@@ -400,3 +400,4 @@ arxiv-1805.06848	Edge-statistics-Vermutung, Beweis (Martinsson u. a. 2019) viel 
 mo-431487	Konkurrenz #131587 nach Merge der Aussage neu geprüft, Beweis besteht lokal check.sh
 oeis-a304239	unformalisiert (Mertens-Rekorde), PR ist nur eine Aussage-Datei
 oeis-a011848.R1.H2	eingereicht (Branch oma/oeis-a011848.R1.H2), Konkurrenz #141147 wegen mehrerer Dateien abgelehnt
+oeis-a273021.R1.H1	eingereicht (Branch oma/oeis-a273021.R1.H1), Konkurrenz #94896 Lint-Fehler (Theoremname)
