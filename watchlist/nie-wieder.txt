@@ -393,3 +393,4 @@ Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R3.H2.R1.H2	von uns bewiesen, Branch 
 Erdos142.erdos_142.variants.lower.R1.H2.R3.H1.R4.H1.R2.H1.R1.H2.R1.H2	U3-Zählsatz (verallgemeinertes von Neumann) für 4-APs, mehrere hundert Zeilen
 Erdos396.erdos_396.R2.H2.R1.H2.R1.H2.R4.H2.R3.H2	bewiesen, aber Konkurrenz-PR #91781 wurde vorher gemergt; nicht einreichen
 Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R3.H1.R2.H3	Fourier-/Gowers-Abschätzung über ZMod p, zu tief
+oeis-a217500.R1.H2	sieht aus wie oeis-a217498.R1.H2, aber f ist ein anderes Polynom; die Voraussetzung ist hier nicht leer, Rest ist eine offene Mersenne-Frage
