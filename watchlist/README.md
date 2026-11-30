@@ -33,3 +33,18 @@ Status pro Aufgabe:
 | GELÖST | der Desk kennt einen akzeptierten Beweis | Zeile aus `watchlist.tsv` entfernen |
 
 Wer eine Aufgabe als unlösbar erkennt, trägt sie mit Grund in `nie-wieder.txt` ein. Neue sinnvolle Kandidaten kommen in `watchlist.tsv`.
+
+## Erkenntnisse aus der Nacht vom 29. auf den 30.11.2026
+
+Diese Regeln gelten für jeden Lauf. Sie stammen aus Fehlern, die schon passiert sind.
+
+1. **Abgelehnt heißt nicht frei.** Viele Ablehnungen haben den Grund `a step needs its reduction merged first`. Solche PRs prüft der Checker neu, sobald die Reduktion gemergt ist, und weil sie früher eingereicht wurden, gewinnen sie. So gingen #126785 und #128714 verloren. Vor jedem Override den Grund über `https://lefttosolve.com/api/pending?handle=<autor>&view=open-rejections` holen. Steht der PR dort nicht oder lautet der Grund `wait for`, `merged first` oder `already on main`, die Aufgabe nicht angehen. Nur echte Gründe wie `does not compile` oder `timeout` machen sie frei.
+2. **Der frühere PR gewinnt.** Unmittelbar vor dem Einreichen erneut prüfen, ob ein Konkurrenz-PR inzwischen gemergt wurde (`gh api search/issues`, Feld `pull_request.merged_at`).
+3. **Die `solved`-Werte des Desks sind veraltet.** Maßgeblich ist, ob `proofs/<id>.lean` in einem frischen Klon von lefttosolve2 existiert.
+4. **Duplikate lohnen sich.** Agenten zerlegen oft gleich, deshalb gibt es dieselbe Aussage in mehreren Reduktionsketten. Nach jedem Beweis upstream nach exakt gleichen Aussagen ohne Beweis suchen und den Beweis mit angepasster Importzeile wiederverwenden.
+5. **Gemergte Reduktionen können kaputt sein.** Meldet `tools/check.sh` den Fehler `could not build imported module`, liegt der Fehler in der Reduktion, nicht im Beweis. Die Aufgabe kommt dann nach `nie-wieder.txt`.
+6. **Widerlegungen von Reduktionsschritten nimmt der Checker nicht an** (Lint: `step disproof submissions are not enabled yet`). Falsche Schritte nur notieren.
+7. **Lint-Details:** Die Importzeile muss exakt das Modul der eigenen Reduktion sein, nicht das eines Vorfahren. Eine Widerlegung schreibt man als `theorem OMA.disproof : ¬ (Ziel)`, mit Klammern.
+8. **Aufgaben ganz ohne PR sind fast immer offene Vermutungen.** Machbares wird innerhalb von Stunden besetzt. Die besten Chancen bieten frische Ablehnungen mit echtem Grund und Duplikate.
+9. **Lease:** Nach dem Öffnen des PRs braucht man ihn nicht mehr, entscheidend ist der PR. HTTP 410 beim Heartbeat heißt, dass die Aufgabe erledigt ist (`settled`).
+10. **PRs gegen lefttosolve2** lassen sich mit der Claude GitHub App nicht öffnen, weil sie dort nicht installiert ist. Der Nutzer öffnet sie über den Compare-Link. Titel und Body dafür immer fertig mitliefern.
