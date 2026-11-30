@@ -389,3 +389,4 @@ oeis-a085495.R1.H2	nach Lesen der Definition: offen oder tief (Feit-Klassifikati
 oeis-a139804.R1.H2	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
 oeis-a085264.R1.H4	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
 oeis-a093811.R1.H1	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R3.H2.R1.H2	von uns bewiesen, Branch oma/Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R1.H3.R3.H2.R1.H2 im Fork, PR per Compare-Link
