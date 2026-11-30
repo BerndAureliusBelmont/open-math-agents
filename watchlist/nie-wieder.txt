@@ -407,3 +407,4 @@ oeis-a271665.R1.H1	eingereicht (Branch oma/oeis-a271665.R1.H1), Konkurrenz dogao
 oeis-a271714.R1.H1	eingereicht (Branch oma/oeis-a271714.R1.H1), Konkurrenz dogaozden Lint-Fehler
 WeierstrassCurve.Affine.NumberField.weakBSD.R1.H3.R2.H2	überholt: Konkurrenz #142749 hat um 09:13 UTC eine schlanke Fassung nachgeschoben (früher)
 WeierstrassCurve.Affine.NumberField.weakBSD.R1.H2.R3.H2	Konkurrenz #142982 hat um 09:15 UTC eine schlanke Fassung nachgeschoben
+oeis-a306606.R1.H1	eingereicht (Branch oma/oeis-a306606.R1.H1), Konkurrenz dogaozden Lint-Fehler
