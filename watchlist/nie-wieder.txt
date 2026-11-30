@@ -396,3 +396,4 @@ Erdos142.erdos_142.variants.lower.R2.H1.R1.H2.R2.H1.R2.H1.R3.H1.R2.H3	Fourier-/G
 oeis-a217500.R1.H2	sieht aus wie oeis-a217498.R1.H2, aber f ist ein anderes Polynom; die Voraussetzung ist hier nicht leer, Rest ist eine offene Mersenne-Frage
 Erdos142.erdos_142.variants.lower.R4.H1.R7.H2.R2.H2.R2.H2.R1.H1	inzwischen upstream bewiesen
 mo-289832	Konkurrenz #94120 nur wegen fehlender Aussage abgelehnt, Beweis besteht lokal check.sh
+arxiv-1805.06848	Edge-statistics-Vermutung, Beweis (Martinsson u. a. 2019) viel zu lang
