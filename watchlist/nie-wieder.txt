@@ -426,3 +426,4 @@ OeisA120424.conjecture2.R1.H1	falsch: für M = 14 gibt es kein n mit 14 < n ≤ 
 oeis-a077510.R1.H1	eingereicht (Branch oma/oeis-a077510.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
 oeis-a232443.R1.H1	eingereicht (Branch oma/oeis-a232443.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
 oeis-a238570.R1.H1	eingereicht (Branch oma/oeis-a238570.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
+oeis-a239884.R1.H1	eingereicht (Branch oma/oeis-a239884.R1.H1), Konkurrenz dogaozden Lint-Fehler H1_holds
