@@ -384,3 +384,8 @@ oeis-a234429.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.
 oeis-a386703.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
 Erdos1072.erdos_1072.parts.i.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
 OeisA232194.conjecture_4.R1.H2.R1.H2	kein PR, offene Vermutung oder zu tief (Sichtung 30.11.)
+oeis-a000225.R1.H1	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+oeis-a085495.R1.H2	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+oeis-a139804.R1.H2	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+oeis-a085264.R1.H4	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
+oeis-a093811.R1.H1	nach Lesen der Definition: offen oder tief (Feit-Klassifikation, offene Richtung, Schranke für alle großen n)
