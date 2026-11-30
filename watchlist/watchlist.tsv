@@ -79,3 +79,9 @@ Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R2.H2.R3.H3	step	NUR-ABGELEH
 Erdos142.erdos_142.variants.lower.R3.H2.R3.H2.R2.H1.R3.H2.R3.H3	step	NUR-ABGELEHNT laut Scan, mathematisch noch nicht bewertet: ∀ (S : Finset ℕ) (k : ℕ), 0 < k → 2 * ((S.powersetCard 3).filter (fun A => ∃ a d : ℕ, 0 < d ∧ A = {a, a + d, a
 arxiv-2511.19744.R1.H1.R1.H1	step	NUR-ABGELEHNT laut Scan, mathematisch noch nicht bewertet: ∀ n : ℕ, 0 < n → 55 ∣ n → ((¬ 3 ∣ n ∧ (¬ 23 ∣ n ∨ (23 ∣ n ∧ ∃ p ∈ ({47, 461, 1013, 2531} : Finset ℕ), ¬ p ∣ n)
 mo-243771.R1.H1.R1.H1	step	NUR-ABGELEHNT laut Scan, mathematisch noch nicht bewertet: ∀ p : ℕ, p.Prime → 5 < p → p % 4 = 1 → ((p % 3 = 2 ∧ ((p + 1) / 6).Prime) ∨ (p % 3 = 1 ∧ ((5 * p + 1) / 6).Pri
+# --- Scan 30.11. (kein PR): Definition genauer lesen ---
+oeis-a000225.R1.H1	step	kein PR; Definition lesen, dann entscheiden: ∀ m : ℕ, AllComposite m → ∃ n : ℕ, m = 2 ^ n - 1
+oeis-a085495.R1.H2	step	kein PR; Definition lesen, dann entscheiden: ∀ n : ℕ, Even n → 12 ≤ n → 2 * maxSL n = maxGL n
+oeis-a139804.R1.H2	step	kein PR; Definition lesen, dann entscheiden: ∀ n m : ℕ, IsLeastValid n m → m < (3 ^ n + 1) ^ 2
+oeis-a085264.R1.H4	step	kein PR; Definition lesen, dann entscheiden: ∀ j : ℕ, frequencyTable.length ≤ j → (level j).Nonempty
+oeis-a093811.R1.H1	step	kein PR; Definition lesen, dann entscheiden: ∀ n : ℕ, 798 < n → n ≤ (50^50)^(2^50)*10^48 → digitProductSum n < n
