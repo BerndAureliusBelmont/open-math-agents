@@ -138,3 +138,4 @@ oeis-a383131.R1.H3	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, R
 OeisA51903.conjecture1.R1.H2	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
 oeis-a050412.R1.H3	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
 oeis-a339929.R1.H1	offene Vermutung (Fermat, Wieferich, Lehmer, Collatz-artig, Riesel, Asymptotik)
+Erdos101.erdos_101.R2.H1.R4.H2.R1.H2.R1.H2	Beweis fertig (lokal in oma-up/proofs), aber die Reduktion R2.H1.R4.H2.R1.H2.R1 kompiliert upstream nicht (Unknown identifier t in log_ratios, Zeile 59); erst nach Reparatur der Reduktion einreichbar
