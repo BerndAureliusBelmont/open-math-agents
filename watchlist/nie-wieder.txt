@@ -87,3 +87,4 @@ oeis-a267824.R1.H1	Binomialkongruenz modulo p^6 (Jacobsthal-Typ), zu tief
 Erdos1052.erdos_1052.R3.H2.R1.H2.R4.H2.R2.H1.R1.H1	von uns bewiesen, eingereicht als lefttosolve2/open-math-agents#126160
 Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R4.H2.R2.H1	von uns bewiesen, eingereicht als lefttosolve2/open-math-agents#126759
 Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R2.H2.R2.H2	von uns bewiesen, eingereicht als lefttosolve2/open-math-agents#126785
+Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R2.H2.R2.H4	Forschungskern (Widerspruch auf Teilkonfiguration), zu tief
