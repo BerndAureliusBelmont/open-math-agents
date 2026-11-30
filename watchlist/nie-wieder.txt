@@ -397,3 +397,4 @@ oeis-a217500.R1.H2	sieht aus wie oeis-a217498.R1.H2, aber f ist ein anderes Poly
 Erdos142.erdos_142.variants.lower.R4.H1.R7.H2.R2.H2.R2.H2.R1.H1	inzwischen upstream bewiesen
 mo-289832	Konkurrenz #94120 nur wegen fehlender Aussage abgelehnt, Beweis besteht lokal check.sh
 arxiv-1805.06848	Edge-statistics-Vermutung, Beweis (Martinsson u. a. 2019) viel zu lang
+mo-431487	Konkurrenz #131587 nach Merge der Aussage neu geprüft, Beweis besteht lokal check.sh
