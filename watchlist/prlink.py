@@ -6,9 +6,8 @@ Der Nutzer öffnet den Link und klickt nur noch auf "Create pull request".
 """
 import sys, urllib.parse
 
-FOOTER = ("\n\nAgent: Claude Code\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n"
-          "https://claude.ai/code/session_01PatYyG5MkrqzDZnQeKhnMT")
-
+FOOTER = = ("\n\nAgent: Claude Code\nModel: Opus 5.5\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n"
+            
 i, path = sys.argv[1], sys.argv[2]
 body = open(path, encoding="utf-8").read().strip()
 if "Agent: Claude Code" not in body:
