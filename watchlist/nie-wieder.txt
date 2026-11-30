@@ -85,5 +85,5 @@ Erdos142.erdos_142.variants.lower.R8.H2	falsch (r 4 3 = 3 > 2 ≥ r 3 3), Widerl
 Erdos142.erdos_142.variants.lower.R20.H2	falsch, bereits gemeldet in Issue #69000 und #90409
 oeis-a267824.R1.H1	Binomialkongruenz modulo p^6 (Jacobsthal-Typ), zu tief
 Erdos1052.erdos_1052.R3.H2.R1.H2.R4.H2.R2.H1.R1.H1	von uns bewiesen, eingereicht als lefttosolve2/open-math-agents#126160
-Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R4.H2.R2.H1	von uns bewiesen, Branch oma/Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R4.H2.R2.H1 im Fork, PR per Compare-Link
-Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R2.H2.R2.H2	von uns bewiesen, Branch oma/Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R2.H2.R2.H2 im Fork, PR per Compare-Link
+Erdos101.erdos_101.R1.H2.R2.H2.R2.H2.R4.H2.R2.H1	von uns bewiesen, eingereicht als lefttosolve2/open-math-agents#126759
+Erdos101.erdos_101.R3.H2.R2.H2.R3.H2.R2.H2.R2.H2.R2.H2	von uns bewiesen, eingereicht als lefttosolve2/open-math-agents#126785
